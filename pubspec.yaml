@@ -1,0 +1,15 @@
+name: howto
+description: Generate Unix commands from natural language using MistralAI.
+version: 1.0.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  args: ^2.7.0
+  dart_console: ^4.1.1
+  mistralai_dart: ^0.0.3+4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
