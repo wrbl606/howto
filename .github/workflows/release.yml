@@ -70,7 +70,7 @@ jobs:
           xcrun notarytool submit howto.zip --key $AUTHKEY_PATH --key-id "$APPLE_API_KEY_ID" --issuer "$APPLE_ISSUER_ID" --wait
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ${{ matrix.artifact }}
           path: howto
